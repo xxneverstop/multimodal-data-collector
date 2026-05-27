@@ -1,0 +1,29 @@
+agent:
+  host: "0.0.0.0"
+  port: 19022
+
+sources:
+  left:
+    type: video
+    path: "test_data/cam_left.mp4"
+    label: "Left Camera"
+    loop: true
+  right:
+    type: video
+    path: "test_data/cam_right.mp4"
+    label: "Right Camera"
+    loop: true
+  hmd:
+    type: video
+    path: "test_data/hmd_view.mp4"
+    label: "HMD View"
+    loop: true
+  imu:
+    type: imu
+    path: "test_data/imu_data.csv"
+    sample_rate: 100
+    label: "IMU"
+    loop: true
+
+output:
+  dir: "output"
